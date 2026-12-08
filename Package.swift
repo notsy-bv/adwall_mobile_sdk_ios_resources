@@ -14,8 +14,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "MembranaAdWallSDK",
-            url: "https://github.com/notsy-bv/adwall_mobile_sdk_ios_resources/releases/download/1.0.3/MembranaAdWallSDK-1.0.3.xcframework.zip",
-            checksum: "170cff4b38d85f424d75760e7ec47a3705644dee30b2383fb7ac8e05a7d315b0"
+            url: "https://github.com/notsy-bv/adwall_mobile_sdk_ios_resources/releases/download/1.0.4/MembranaAdWallSDK-1.0.4.xcframework.zip",
+            checksum: "a2f51a8968c8cf0fc21764de53f9922298ee54d4867f787a978e54eaf19e71ea"
         ),
         .target(
             name: "MembranaAdWallSDKDependencies",

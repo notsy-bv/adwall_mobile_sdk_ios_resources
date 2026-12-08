@@ -43,7 +43,7 @@ it independently. No Google Mobile Ads type appears in the Membrana public API.
    https://github.com/notsy-bv/adwall_mobile_sdk_ios_resources
    ```
 
-3. Set **Dependency Rule** to **Up to Next Major Version** starting at `1.0.3`, or pin the
+3. Set **Dependency Rule** to **Up to Next Major Version** starting at `1.0.4`, or pin the
    exact version approved for your integration.
 4. Add the **MembranaAdWallSDK** library product to your application target.
 
@@ -57,7 +57,7 @@ Xcode resolves
 dependencies: [
     .package(
         url: "https://github.com/notsy-bv/adwall_mobile_sdk_ios_resources.git",
-        from: "1.0.3"
+        from: "1.0.4"
     )
 ],
 targets: [
@@ -282,6 +282,11 @@ counterpart is `WebViewClient.onRenderProcessGone`, which requires replacing the
 Remote settings own the wall's *content* — title, description, CTA copy, close-button eligibility,
 and your brand logo. `MembranaAdWallAppearance` only restyles how that content is drawn, so the card
 can match your app's design language.
+
+The SDK trims your logo's empty margins, makes a plain white, black, or grey background transparent,
+and sizes the logo by visual weight in a slot of up to 160 × 64 points, adding a plate only where it
+would not otherwise read (for example a white-background logo in Dark Mode). For the sharpest result,
+upload a transparent PNG with no padding and at least 480 pixels on its longer side.
 
 There are three levels, each overriding the one before it:
 
